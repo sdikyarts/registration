@@ -1,0 +1,12 @@
+{
+    "owner": {
+        "username": "sdikyarts",
+        "email": "wtrcrss.family@example.com",
+        "repo": "https://github.com/sdikyarts/invusuke"
+    },
+
+    "records": {
+        "CNAME": "invusuke.vercel.app",
+    },
+    "proxied": false
+}
